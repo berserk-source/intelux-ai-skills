@@ -74,7 +74,7 @@ main{max-width:860px;margin:0 auto}img{width:100%;height:auto;border-radius:10px
 .btn{display:inline-block;margin:20px 12px 0 0;padding:10px 18px;border:1px solid #39c5cf;border-radius:8px;text-decoration:none}
 ul,ol{padding-left:1.2em}h3{font-size:1rem;color:#f1f5fb;margin:1.2em 0 .2em}pre{overflow:auto;background:#0b111c;border:1px solid #1c2638;border-radius:8px;padding:12px}</style></head>
 <body><main><h1>${esc(h1)}</h1><img src="${img}" width="1280" height="640" alt="${esc(alt)}"><p>${esc(desc)}</p>${points}${steps}${install}${faq}
-<a class="btn" href="${repo}">Open on GitHub</a>${s.slug ? `<a class="btn" href="${repo}/SKILL.md">Read SKILL.md</a>` : ''}
+<a class="btn" href="${repo}">Open on GitHub</a>${s.slug ? `<a class="btn" href="${repo.replace("/tree/", "/blob/")}/SKILL.md">Read SKILL.md</a>` : ''}
 ${links}</main></body></html>
 `;
 };
