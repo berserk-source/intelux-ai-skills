@@ -1,8 +1,102 @@
 [
-  { "slug": "", "out": "assets/social-preview.png", "kicker": "BOLIVIAN-PERU · FREE &amp; OPEN-SOURCE", "title": "AI Skills<br/><span class=\"c\">Library</span>", "sub": "Production-grade <b>AI skills</b>, battle-tested on real software. Drop into Claude Code, Cursor, or any agent. <b>No mock data. No fluff.</b>", "chips": ["<b>skills</b>", "Anthropic format", "MIT"] },
-  { "slug": "agent-ops-board", "kicker": "SKILL · AUTONOMOUS OPERATIONS", "title": "Agent<br/><span class=\"c\">Ops Board</span>", "sub": "Run a company with AI agents: <b>one authority, one coordinator, bounded executors</b>, kill switch, idempotent side effects and one board as the record.", "chips": ["<b>control plane</b>", "verified outcomes", "write-then-read-back"] },
-  { "slug": "system-map-visualization", "kicker": "SKILL · ARCHITECTURE", "title": "System<br/><span class=\"c\">Map</span>", "sub": "A <b>live 3D WebGL map</b> plus a PlantUML diagram of any codebase, from one <b>code-verified</b> data file.", "chips": ["<b>WebGL</b>", "PlantUML", "real telemetry"] },
-  { "slug": "niche-pitch-engine", "kicker": "SKILL · B2B OUTREACH", "title": "Niche<br/><span class=\"c\">Pitch Engine</span>", "sub": "Research a niche, build dossiers and two-step pitches, <b>adversarial QA</b> on every claim, and a <b>human-gated send</b>.", "chips": ["<b>dossiers</b>", "claim QA", "send gate"] },
-  { "slug": "agentic-chat-interface", "kicker": "SKILL · FRONT-END", "title": "Agentic<br/><span class=\"c\">Chat UI</span>", "sub": "A streaming agent chat front-end: <b>SSE</b>, live tool-call timeline, thinking panel, stop and retry. <b>No chat library.</b>", "chips": ["<b>SSE</b>", "React", "10-event contract"] },
-  { "slug": "brotli-decoder-cve-fix", "kicker": "SKILL · SECURITY", "title": "Brotli<br/><span class=\"c\">CVE Fix</span>", "sub": "Verify <b>CVE-2026-111497</b> against primary sources, prove exposure safely, block at the nginx edge, patch and <b>verify running processes</b>.", "chips": ["<b>CVE-2026-111497</b>", "nginx guard", "zero-downtime"] }
+ {
+  "slug": "",
+  "out": "assets/social-preview.png",
+  "kicker": "BOLIVIAN-PERU · FREE &amp; OPEN-SOURCE",
+  "title": "AI Skills<br/><span class=\"c\">Library</span>",
+  "sub": "Production-grade <b>AI skills</b>, battle-tested on real software. Drop into Claude Code, Cursor, or any agent. <b>No mock data. No fluff.</b>",
+  "chips": [
+   "<b>skills</b>",
+   "Anthropic format",
+   "MIT"
+  ]
+ },
+ {
+  "slug": "agent-ops-board",
+  "kicker": "SKILL · AUTONOMOUS OPERATIONS",
+  "title": "Agent<br/><span class=\"c\">Ops Board</span>",
+  "sub": "Run a company with AI agents: <b>one authority, one coordinator, bounded executors</b>, kill switch, idempotent side effects and one board as the record.",
+  "chips": [
+   "<b>control plane</b>",
+   "verified outcomes",
+   "write-then-read-back"
+  ]
+ },
+ {
+  "slug": "system-map-visualization",
+  "kicker": "SKILL · ARCHITECTURE",
+  "title": "System<br/><span class=\"c\">Map</span>",
+  "sub": "A <b>live 3D WebGL map</b> plus a PlantUML diagram of any codebase, from one <b>code-verified</b> data file.",
+  "chips": [
+   "<b>WebGL</b>",
+   "PlantUML",
+   "real telemetry"
+  ]
+ },
+ {
+  "slug": "niche-pitch-engine",
+  "kicker": "SKILL · B2B OUTREACH",
+  "title": "Niche<br/><span class=\"c\">Pitch Engine</span>",
+  "sub": "Research a niche, build dossiers and two-step pitches, <b>adversarial QA</b> on every claim, and a <b>human-gated send</b>.",
+  "chips": [
+   "<b>dossiers</b>",
+   "claim QA",
+   "send gate"
+  ]
+ },
+ {
+  "slug": "agentic-chat-interface",
+  "kicker": "SKILL · FRONT-END",
+  "title": "Agentic<br/><span class=\"c\">Chat UI</span>",
+  "sub": "A streaming agent chat front-end: <b>SSE</b>, live tool-call timeline, thinking panel, stop and retry. <b>No chat library.</b>",
+  "chips": [
+   "<b>SSE</b>",
+   "React",
+   "10-event contract"
+  ]
+ },
+ {
+  "slug": "brotli-decoder-cve-fix",
+  "kicker": "SKILL · SECURITY",
+  "title": "Brotli<br/><span class=\"c\">CVE Fix</span>",
+  "sub": "Verify <b>CVE-2026-111497</b> against primary sources, prove exposure safely, block at the nginx edge, patch and <b>verify running processes</b>.",
+  "chips": [
+   "<b>CVE-2026-111497</b>",
+   "nginx guard",
+   "zero-downtime"
+  ]
+ },
+ {
+  "slug": "ops-master",
+  "kicker": "SKILL · AI OPERATIONS",
+  "title": "Ops<br/><span class=\"c\">Master</span>",
+  "sub": "Run <b>sales, CRM, support, partner outreach and the ops board</b> with AI agents: one guarded send path, owner-gated money, outcomes measured in <b>paid orders</b>.",
+  "chips": [
+   "<b>email · tickets · Telegram</b>",
+   "earned autonomy",
+   "board of record"
+  ],
+  "h1": "Ops Master: an AI agent skill for sales, CRM, support and outreach",
+  "keywords": [
+   "AI agent skill",
+   "Claude skill",
+   "sales automation",
+   "CRM",
+   "customer support replies",
+   "cold email outreach",
+   "partner program",
+   "ops board",
+   "human approval",
+   "Anthropic skills"
+  ],
+  "points": [
+   "Replies on email, tickets and Telegram, written from the whole conversation, not the last message.",
+   "A CRM with notes on every touch, promises with due dates and one lead score.",
+   "Sales loops for renewals, win-backs, upsells and abandoned checkouts.",
+   "Niche B2B outreach with a dossier per company and one honest email.",
+   "A board of record with decisions, tasks, receipts and a daily owner brief.",
+   "An autonomy ladder: agents earn the right to send, one message class at a time, and money stays with the owner."
+  ]
+ },
+  {"slug": "dispute-ring-detector", "kicker": "SKILL · FRAUD &amp; DISPUTES", "title": "Dispute<br/><span class=\"c\">Ring Detector</span>", "sub": "Find the accounts and card rings behind <b>fraud disputes</b> in your own payment data: leakage-safe features, <b>measured lift</b>, ring graphs and a human-approved action ladder.", "chips": ["<b>Wilson intervals</b>", "ring graph", "VAMP-aware"], "h1": "Dispute Ring Detector: find the accounts and card rings behind fraud disputes", "keywords": ["chargeback fraud detection", "dispute fraud", "fraud ring detection", "early fraud warnings", "card testing", "Stripe disputes", "chargeback prevention", "Visa VAMP", "Claude skill", "AI agent skill"], "points": ["Leakage-safe features built only from events before the first dispute or warning.", "Measured lift with Wilson intervals for every signal, and an honest list of signals that did not separate.", "A transparent additive score fitted on a time split, replayed charge by charge in money.", "Ring discovery from shared cards, devices and rarely shared addresses.", "A human-approved action ladder: watch, step up, hold, refund before the dispute, contest with evidence."], "seoTitle": "Dispute Ring Detector: chargeback and dispute fraud detection skill for AI agents", "steps": ["Export your charges, declines, disputes, early fraud warnings and refunds (a read-only recipe for Stripe is included).", "Build leakage-safe features: only events from before each account's first dispute or warning count.", "Measure every signal: lift with a Wilson interval, plus the signals that did not separate.", "Fit a transparent point score on older accounts and test it on newer ones.", "Replay candidate rules charge by charge to see the fraud loss stopped and the good revenue touched.", "Link accounts that share cards, devices or rarely shared addresses into rings.", "Get a report with evidence per account and a recommended action that a person approves."], "install": "git clone https://github.com/berserk-source/intelux-ai-skills\ncp -r intelux-ai-skills/dispute-ring-detector .claude/skills/\n# then ask your agent: \"Follow the dispute-ring-detector skill on my payment export\"", "faq": [{"q": "What does the Dispute Ring Detector do?", "a": "It finds the accounts and linked groups of accounts behind fraud disputes and early fraud warnings in a card merchant's own payment data, and shows which signals and rules would have stopped them, measured in money."}, {"q": "Which payment processors does it work with?", "a": "The method works with any card processor export. The field names and the read-only export recipe are written for Stripe first."}, {"q": "Does it send my payment data anywhere?", "a": "No. The scripts use only the Python standard library, read local CSV or JSON files and make no network calls. Identifiers are hashed before analysis."}, {"q": "Does it block or refund customers automatically?", "a": "No. It recommends an action per account, from watching to refunding before a dispute, and a person approves every step that touches money or a customer."}, {"q": "Can I try it without my own data?", "a": "Yes. It ships with synthetic sample data, a sample report and tests, so you can run the whole pipeline first."}, {"q": "Is it free to use?", "a": "Yes. It is published under the MIT licence."}]}
 ]

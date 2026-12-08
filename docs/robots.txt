@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://berserk-source.github.io/intelux-ai-skills/sitemap.xml
