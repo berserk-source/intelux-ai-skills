@@ -35,18 +35,18 @@ const imgPath = s => s.out || `${s.slug}/assets/og.png`;
 const pageImg = s => (s.slug ? `${s.slug}/og.png` : 'social-preview.png');
 const page = (s, links) => {
   const name = text(s.title);
-  const title = s.seoTitle || (s.slug ? `${name} · intelux AI skills` : 'intelux AI skills');
+  const title = s.seoTitle || (s.slug ? `${name} · Intelux AI Skills` : 'Intelux AI Skills');
   const desc = text(s.sub);
   const img = `${SITE}/${pageImg(s)}`, alt = `${name}: ${desc}`;
   const url = `${SITE}/${s.slug ? `${s.slug}/` : ''}`, repo = s.slug ? `${REPO}/tree/main/${s.slug}` : REPO;
-  const h1 = s.h1 || (s.slug ? `${name}: an AI agent skill` : 'intelux AI skills: free, production-grade skills for Claude, Cursor and any agent');
+  const h1 = s.h1 || (s.slug ? `${name}: an AI agent skill` : 'Intelux AI Skills: free, production-grade skills for Claude, Cursor and any agent');
   const points = s.points ? `<h2>What it does</h2><ul>${s.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
   const steps = s.steps ? `<h2>How it works</h2><ol>${s.steps.map(p => `<li>${esc(p)}</li>`).join('')}</ol>` : '';
   const install = s.install ? `<h2>Use it</h2><pre><code>${esc(s.install)}</code></pre>` : '';
   const faq = s.faq ? `<h2>Questions</h2>${s.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}` : '';
   const extra = [
     s.slug && { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'intelux AI skills', item: `${SITE}/` },
+      { '@type': 'ListItem', position: 1, name: 'Intelux AI Skills', item: `${SITE}/` },
       { '@type': 'ListItem', position: 2, name, item: url }] },
     s.faq && { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faq.map(f => (
       { '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
@@ -57,13 +57,13 @@ const page = (s, links) => {
     author: { '@type': 'Person', name: 'berserk-source', url: 'https://github.com/berserk-source' },
     keywords: (s.keywords || []).join(', ') || undefined, image: img,
   } : {
-    '@context': 'https://schema.org', '@type': 'WebSite', name: 'intelux AI skills', url, description: desc,
+    '@context': 'https://schema.org', '@type': 'WebSite', name: 'Intelux AI Skills', url, description: desc,
   };
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#05070d">${s.keywords ? `<meta name="keywords" content="${esc(s.keywords.join(', '))}">` : ''}
-<meta property="og:type" content="website"><meta property="og:site_name" content="intelux AI skills"><meta property="og:locale" content="en_US"><meta property="og:url" content="${url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Intelux AI Skills"><meta property="og:locale" content="en_US"><meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:image" content="${img}"><meta property="og:image:secure_url" content="${img}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta property="og:image:alt" content="${esc(alt)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}">

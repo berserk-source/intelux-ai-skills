@@ -1,99 +1,84 @@
 <div align="center">
 
-<img src="assets/social-preview.png" alt="intelux prompt library — free, production-grade AI skills & explainers" width="820" />
+<img src="assets/social-preview.png" alt="Intelux AI Skills: six free, production-grade skills for AI agents" width="820" />
 
-# intelux prompt library
+# Intelux AI Skills
 
-**Free, production-grade AI skills & explainers — battle-tested on real software, not toy demos.**
+**Six free skills that teach an AI agent to do real company work: sell, support, research leads, run operations, catch payment fraud and map your code.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-6-blue.svg)](#skills)
-[![Format](https://img.shields.io/badge/format-Anthropic%20Skill-8A63D2.svg)](https://github.com/anthropics/skills)
+[![Skills](https://img.shields.io/badge/skills-6-blue.svg)](#the-skills)
+[![Format](https://img.shields.io/badge/format-SKILL.md-8A63D2.svg)](https://github.com/anthropics/skills)
+[![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Cursor%20%C2%B7%20any%20agent-black.svg)](#how-to-use-a-skill)
+
+[Browse the skills](https://berserk-source.github.io/intelux-ai-skills/) · [In Lithuanian and English on northwesternsolutions.org](https://www.northwesternsolutions.org/en/skills)
 
 </div>
 
 ---
 
-A growing, open collection of **skills** (reusable AI-agent prompts in the
-[Anthropic skill format](https://github.com/anthropics/skills)) and **explainers**.
-Each one is something we actually built and shipped — extracted into a portable form so
-you can drop it into Claude Code, Cursor, Copilot, or any LLM agent and get the same
-result on **your** codebase.
+## What is a skill?
 
-Every skill here follows two non-negotiable principles:
+A skill is a folder with a `SKILL.md` file: plain instructions that an AI agent reads and then carries out in **your** project.
+Claude Code, Cursor, Copilot or any other agent can use them. Each skill here comes from work that ran in a real company.
+We took out the parts specific to that company and published the rest.
 
-1. **Deep, real analysis — no mock data.** Skills instruct the agent to read your actual
-   code/config and verify every claim against a real file. Nothing is invented or
-   placeholdered. If a value can't be verified, it isn't shown.
-2. **No fluff.** Concrete steps, real code, the hard-won gotchas. Optimized for an agent
-   to *execute*, not to read nicely.
+Two rules hold for every skill:
+
+1. **Real data only.** The agent reads your actual files, records and exports. Nothing is invented. If something cannot be checked, the skill says so instead of guessing.
+2. **People stay in charge.** Anything that sends a message, spends money or changes a customer record waits for a human to approve it, unless you deliberately give the agent that authority.
 
 ---
 
-## Skills
+## The skills
 
-| Skill | What it does |
+| Skill | Use it when you want an agent to… |
 |---|---|
-| [**system-map-visualization**](system-map-visualization/) | Deeply analyzes any codebase, then builds a **live, animated 3D WebGL "system map"** of the whole ecosystem **+ a static PlantUML architecture diagram**, both from one code-verified data file. Real-time telemetry, clickable nodes, guided end-to-end journeys. No backend of its own — one self-contained static HTML file. |
-| [**niche-pitch-engine**](niche-pitch-engine/) | Runs a **verified B2B outreach pipeline** for any niche: industry-mechanics research, registry/signal-driven target shortlist, per-company dossiers, two-step pitch emails in the target language, **adversarial claim-by-claim QA**, and a persisted approval queue behind a hard send gate (opt-outs, dedup, SQL-enforced caps, mandatory legal footer, human approves every send). Truthful-only by construction — no invented facts, no fake social proof. |
-| [**agentic-chat-interface**](agentic-chat-interface/) | Builds a production-grade **streaming agent chat front-end**: SSE-streamed conversation, live tool-call timeline, collapsible "thinking" panel, stop/retry/abort, graceful failure. Framework-light (React + `fetch` + Streams API + Tailwind) — no chat library, no SSE library. Decoupled from any backend by one 10-event SSE contract. |
-| [**agent-ops-board**](agent-ops-board/) | Autonomous company engine: authority, control plane, verified outcomes, board as record. Runs a company or multi-sided ecosystem (customers, suppliers, partners, resellers) with **one top authority (owner or approver groups), one coordinator agent and bounded executors**: a decision-rights matrix and earned-autonomy ladder, kill switch, per-loop pauses and outcome circuit breakers, an idempotent side-effect state machine that never blindly retries, reviewed bulk batches, verification at the source, owner briefs, and a paced board helper (`export` / `health` / `post` with write-then-read-back). |
-| [**ops-master**](ops-master/) | One operating manual for running **sales, CRM, support replies, a partner program, niche B2B outreach and the operations board** with AI agents: one guarded send path (plan, lint, approval, dispatch gates, read-back), one earned-autonomy ladder, owner-gated money, a board of record, and outcomes measured in verified paid orders. Covers email, tickets and Telegram; X and Discord are proposed channels that start on hold. Brand facts live in a fill-in binding. Merges the harness of a reply autopilot with **agent-ops-board** and **niche-pitch-engine**. |
-| [**dispute-ring-detector**](dispute-ring-detector/) | Finds the **accounts and card rings behind fraud disputes and early fraud warnings** in a card merchant's own payment export, like a careful analyst: leakage-safe features, **measured lift with Wilson intervals**, a transparent additive score fitted on a time split, every candidate rule **replayed charge by charge in money** on a held-out period, ring graphs, and a **human-approved action ladder** (watch, 3-D Secure step-up, hold, refund as fraud before the dispute, contest). Reports monthly ratios against card-network monitoring bars from primary sources. Includes standard-library Python scripts, tests and a synthetic sample report. |
+| [**AI Sales & Support Operator**](ai-sales-and-support-operator/) | …run sales, the CRM, support replies, a partner program and B2B outreach from one place. Every outgoing message goes through one guarded path: plan, check, human approval, send, read back. Success is counted in verified paid orders, not messages sent. Covers email, tickets and Telegram. Includes an offer and persuasion reference that keeps the structure of proven sales frameworks and removes everything that cannot be proven. |
+| [**AI Company Control Board**](ai-company-control-board/) | …help run a whole company or a network of customers, suppliers and partners with several agents. One owner sets the authority, one coordinator agent hands out the work, and the other agents act within limits. A kill switch, per-task pauses, safe retries, reviewed bulk actions and one shared board record what happened. |
+| [**B2B Lead Research & Outreach**](b2b-lead-research-and-outreach/) | …find the right companies in any niche and write to them truthfully. It researches how the industry works, builds a shortlist from public registers and signals, writes a dossier per company and a two-step letter in the target language, then checks every claim. Nothing is sent until a person approves it, behind opt-outs, deduplication and daily limits. |
+| [**Chargeback Fraud Finder**](chargeback-fraud-finder/) | …find the accounts and card rings behind your disputes and fraud warnings, using your own payment export. It measures which signals really predict fraud and tests every rule charge by charge on past data, in money. It then proposes actions a person approves: watch, 3-D Secure, hold, refund before the dispute, or contest. Python scripts, tests and a sample report included. |
+| [**Codebase 3D Map**](codebase-3d-map/) | …understand a large system at a glance. The agent reads the code and builds a live, clickable 3D map of every service and data flow, plus a static architecture diagram, both from one file that it checks against the code. |
+| [**AI Agent Chat UI**](ai-agent-chat-ui/) | …give users a proper chat window for an AI agent. It streams the answer, shows each tool call as it happens, has a thinking panel and stop and retry buttons, and fails gracefully. React, `fetch` and Tailwind only, connected to any backend by one small event contract. |
 
-_More coming. Watch / star the repo._
-
----
-
-## Social previews
-
-Each skill has its own preview card (`<skill>/assets/og.png`). GitHub folder links always show the repository's
-preview, so share a skill with its page instead, which carries that skill's card:
-`https://berserk-source.github.io/intelux-ai-skills/<skill>/` (for example
-[agent-ops-board](https://berserk-source.github.io/intelux-ai-skills/agent-ops-board/)).
-Cards and pages are generated by `node assets/og/build.mjs` from `assets/og/skills.json`; add a row there for a new skill.
+Every skill has its own page with a preview card for sharing:
+`https://berserk-source.github.io/intelux-ai-skills/<skill>/`, for example
+[AI Company Control Board](https://berserk-source.github.io/intelux-ai-skills/ai-company-control-board/).
 
 ---
 
 ## How to use a skill
 
-Each skill is a top-level folder containing a `SKILL.md` (the prompt) plus any helper files.
-Pick whichever path fits your tool:
+**Read it first.** A skill runs with your agent's permissions. Read the `SKILL.md` and any scripts before you install it.
 
-**Claude Code / Claude Agent SDK** — drop the skill folder into your project's
-`.claude/skills/` (or `~/.claude/skills/`). Claude discovers it by the `description:` in the
-frontmatter and invokes it when your request matches.
+**Claude Code / Claude Agent SDK.** Copy the folder into your project's `.claude/skills/` or into `~/.claude/skills/`:
 
-**Cursor / Copilot / Windsurf / any chat** — open the `SKILL.md`, paste its contents into
-the chat as context, and add a one-line ask, e.g. _"Follow this skill to build a system map
-of THIS repo."_ The agent reads your code and produces the artifacts.
+```bash
+git clone https://github.com/berserk-source/intelux-ai-skills.git
+cp -r intelux-ai-skills/ai-sales-and-support-operator your-project/.claude/skills/
+```
 
-**Plain API** — send the `SKILL.md` body as a system/developer message, then ask the model
-to apply it to your repository (give it file access via your tool layer).
+Claude finds the skill by the `description:` at the top of `SKILL.md` and uses it when your request matches.
 
-> The skills are tool-agnostic. They assume the agent can read files and run shell commands
-> in your project. They never require our infrastructure.
+**Cursor, Copilot, Windsurf or any chat.** Paste the contents of `SKILL.md` into the chat and add one line, for example
+_"Follow this skill to build a 3D map of this repository."_
 
----
+**API.** Send the `SKILL.md` text as the system message, give the model access to your files through your tools, and ask it to apply the skill.
 
-## Why these exist
-
-These come out of real production work. When something gets solved cleanly enough to
-generalize, the reusable core is extracted and published here — free, MIT. Use it, fork it,
-ship it. No attribution required.
-
-If a skill saved you time, a ⭐ is appreciated — it tells us which ones to keep investing in.
+> The skills need only an agent that can read files and run commands in your project. They never depend on our servers.
 
 ---
 
 ## Contributing
 
-PRs welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). The bar: it must be something real you
-shipped, it must analyze real systems (no mock data), and it must be concrete enough that an
-agent can execute it end-to-end without hand-holding.
+Pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). The bar: it must be something you really shipped, it must work on real systems (no mock data), and an agent must be able to follow it from start to finish without help.
+
+Preview cards and share pages are generated with `node assets/og/build.mjs` from `assets/og/skills.json`. Add a row there for a new skill.
+
+If a skill saved you time, a ⭐ tells us which ones to keep improving.
 
 ---
 
 ## License
 
-MIT © 2026 berserk-source — see [LICENSE](LICENSE). Do whatever you want.
+MIT © 2026 berserk-source. See [LICENSE](LICENSE).
